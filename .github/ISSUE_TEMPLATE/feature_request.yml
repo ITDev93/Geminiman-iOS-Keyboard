@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest an improvement to GeminiMan iOS Keyboard
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Search existing requests first. Do not include private information in this public issue."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this feature solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Describe the feature you would like
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or examples (optional)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and removed private information.
+          required: true
