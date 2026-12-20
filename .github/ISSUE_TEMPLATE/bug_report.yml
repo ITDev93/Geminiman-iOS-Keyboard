@@ -1,0 +1,57 @@
+name: Bug report
+description: Tell us about a problem with GeminiMan iOS Keyboard
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Search existing issues first. Issues are public. Remove private typed text, passwords, personal information and identifiers from all screenshots and logs."
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "e.g. version shown in About"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+    validations:
+      required: true
+  - type: input
+    id: configuration
+    attributes:
+      label: Keyboard style, theme and language
+      placeholder: "Classic / Dark / English + Arabic"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use dummy text only.
+      placeholder: "1. Open ...\n2. Tap ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or sanitized logs (optional)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and removed private information.
+          required: true
